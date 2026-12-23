@@ -1,0 +1,11 @@
+product_id,product_name,category,selling_price,unit_cost,reorder_level
+P001,Fresh Milk 1L,Dairy,110,78,420
+P002,White Bread,Bakery,65,38,300
+P003,Long Grain Rice 2kg,Groceries,320,245,180
+P004,Cooking Oil 1L,Groceries,245,190,160
+P005,Farm Eggs Tray,Dairy,450,360,95
+P006,Fresh Tomatoes 1kg,Produce,120,70,130
+P007,Chicken 1kg,Meat,520,390,75
+P008,Orange Juice 1L,Beverages,180,115,110
+P009,Laundry Detergent,Household,280,205,90
+P010,Bananas 1kg,Produce,95,52,150
